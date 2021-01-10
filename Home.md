@@ -6,7 +6,7 @@ Welcome to the OOP-Ex3 wiki!
 * Make comparison for the implementation of selected algorithms of the graph in Python versus 2 other implementations:
 of ex2 project which implemented in Java and of the Python library for graphs - NetworkX.
 
-Our results for run time comparison of selected algorithms using given graphs in JSON format (can be found in [data folder](https://github.com/LielVaknin/OOP-Ex3/tree/master/data)): 
+Our results for run time comparison of selected algorithms using given graphs loaded from JSON files (can be found in [data folder](https://github.com/LielVaknin/OOP-Ex3/tree/master/data)): 
 |          |     Python implementation      |  Java implementation | NetworkX implementation |
 |----------|:-------------:|------:|------:|
 | shortest_path | | |
