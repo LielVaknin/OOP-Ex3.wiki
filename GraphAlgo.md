@@ -1,4 +1,4 @@
-This class implemented in the GraphAlgo file which included in the DWGraph package.<br />
+This class implemented in the GraphAlgo file which included in the src package.<br />
 It inherits from the given GraphAlgoInterface abstract class and represents a Directed Weighted Graph Theory algorithms.
 
 The class includes a set of operations applicable on a graph type of [DiGraph](https://github.com/LielVaknin/Ex3/wiki/DiGraph).
@@ -6,7 +6,7 @@ The class includes a set of operations applicable on a graph type of [DiGraph](h
 #### GraphAlgo methods:
 
 * *def _ _ init _ _(self, graph: DiGraph)* - This _ _ *init* _ _ method initializes a variable called graph with a given graph type of DiGraph class.
-* *def get_graph(self) -> GraphInterface* - Returns the directed weighted graph on which the algorithms works on.
+* *def get_graph(self) -> DiGraph* - Returns the directed weighted graph on which the algorithms works on.
 * *def load_from_json(self, file_name: str) -> bool* -  Loads a graph from a JSON file. Returns True if the loading was successful, False otherwise.
 * *def save_to_json(self, file_name: str) -> bool* - Saves the graph in JSON format to a file. Returns True if the save was successful, False otherwise.
 * *def shortest_path(self, id1: int, id2: int) -> (float, list)* - Returns the shortest path from node id1 to node id2 and the distance of it using Dijkstra's Algorithm. It returns a Tuple with the length of path and a list of the nodes ids that the path goes through - If there is no path between id1 and id2, or one of them dose not exist the function returns (float('inf'),[]).
