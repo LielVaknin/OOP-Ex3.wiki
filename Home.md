@@ -31,5 +31,9 @@ Our results for run time comparison of selected algorithms using given graphs lo
 | G_20000_160000_0.json |1.5870063304901123s | |-------------------------------|
 | G_30000_240000_0.json |4.76577091217041s | |-------------------------------|
 
+__The specification of the computer on which we performed the comparison of the running times listed above:__
+* Processor: i5-7200U 2.50GHZ
+* Installed memory (RAM)
+* 
 
 
