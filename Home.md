@@ -10,7 +10,7 @@ Our results for run time comparison of selected algorithms using given graphs lo
 |          |     Python implementation      |  Java implementation | NetworkX implementation |
 |----------|:-------------:|------:|------:|
 | shortest_path | | |
-| G_10_80_0.json |0.0s |0.0 |0.0s
+| G_10_80_0.json |0.0s |0.0s |0.0s
 | G_100_800_0.json |0.001009225845336914s |0.003s |0.0009763240814208984s
 | G_1000_8000_0.json |0.008789539337158203s |0.048s |0.001991748809814453s
 | G_10000_80000_0.json |0.251767635345459s |0.2s |0.20882296562194824s
