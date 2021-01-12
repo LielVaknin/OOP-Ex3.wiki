@@ -8,7 +8,7 @@ of ex2 project which implemented in Java and of the Python library for graphs - 
 
 Our results for the runtime comparison of selected algorithms using given graphs loaded from given JSON files (Those JSON files can be found in [data folder](https://github.com/LielVaknin/OOP-Ex3/tree/master/data)): 
 |          |     Python implementation      |  Java implementation | NetworkX implementation |
-|----------|:-------------:|:------:|:------:|
+|:----------:|:-------------:|:------:|:------:|
 | shortest_path | | |
 | G_10_80_0.json | 0.0s | 0.0s | 0.0s
 | G_100_800_0.json | 0.001009225845336914s | 0.003s | 0.0009763240814208984s
