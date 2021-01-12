@@ -6,7 +6,7 @@ Welcome to the OOP-Ex3 wiki!
 * Make comparison for the implementation of selected algorithms of the graph in Python versus 2 other implementations:
 of ex2 project which implemented in Java and of the Python library for graphs - NetworkX.
 
-Our results for run time comparison of selected algorithms using given graphs loaded from JSON files (can be found in [data folder](https://github.com/LielVaknin/OOP-Ex3/tree/master/data)): 
+Our results for the runtime comparison of selected algorithms using given graphs loaded from given JSON files (Those JSON files can be found in [data folder](https://github.com/LielVaknin/OOP-Ex3/tree/master/data)): 
 |          |     Python implementation      |  Java implementation | NetworkX implementation |
 |----------|:-------------:|:------:|:------:|
 | shortest_path | | |
@@ -33,18 +33,18 @@ Our results for run time comparison of selected algorithms using given graphs lo
 
 ## Comparison of running times using bar graph:
 
-### Shortest path algorithm
+### *Shortest path algorithm*
 ![Shortest path graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Shortest%20path%20graph.PNG)
 
-### Connected component algorithm
+### *Connected component algorithm*
 ![Connected component graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Connected%20component%20graph.PNG)
 
-### Connected components algorithm
+### *Connected components algorithm*
 ![Connected components graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Connected%20components%20graph.PNG)
 
 *For more information about those algorithms can be found [here](https://github.com/LielVaknin/OOP-Ex3/wiki/GraphAlgo)*
 
-__Computer's specification on which we performed the comparison of the running times listed above:__
+## Computer's specification on which we performed the runtime comparison of the algorithms mentioned above:
 * Processor: i5-7200U 2.50GHZ.
 * Installed memory (RAM): 16.0 GB.
 * Operating system: Microsoft Windows 10 pro 64 bit.
