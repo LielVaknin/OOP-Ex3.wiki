@@ -31,7 +31,7 @@ Our results for the runtime comparison of selected algorithms using given graphs
 | G_20000_160000_0.json | 1.5870063304901123s | 44.01s |-------------------------------|
 | G_30000_240000_0.json | 4.76577091217041s | 80.845s |-------------------------------|
 
-## Comparison of running times using bar graph:
+## Comparison of running times represented using bar graph:
 
 ### *Shortest path algorithm*
 ![Shortest path graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Shortest%20path%20graph.PNG)
