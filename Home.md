@@ -31,6 +31,19 @@ Our results for run time comparison of selected algorithms using given graphs lo
 | G_20000_160000_0.json | 1.5870063304901123s | 44.01s |-------------------------------|
 | G_30000_240000_0.json | 4.76577091217041s | 80.845s |-------------------------------|
 
+## Comparison of running times using bar graph:
+
+### Shortest path algorithm
+![Shortest path graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Shortest%20path%20graph.PNG)
+
+### Connected component algorithm
+![Connected component graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Connected%20component%20graph.PNG)
+
+### Connected components algorithm
+![Connected components graph](https://github.com/LielVaknin/OOP-Ex3/blob/master/resources/Connected%20components%20graph.PNG)
+
+*For more information about those algorithms can be found [here](https://github.com/LielVaknin/OOP-Ex3/wiki/GraphAlgo)*
+
 __Computer's specification on which we performed the comparison of the running times listed above:__
 * Processor: i5-7200U 2.50GHZ.
 * Installed memory (RAM): 16.0 GB.
