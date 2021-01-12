@@ -34,6 +34,6 @@ Our results for run time comparison of selected algorithms using given graphs lo
 __Computer's specification on which we performed the comparison of the running times listed above:__
 * Processor: i5-7200U 2.50GHZ.
 * Installed memory (RAM): 16.0 GB.
-* System type: Windows 10 pro 64 bit.
+* Operating system: Microsoft Windows 10 pro 64 bit.
 
 
