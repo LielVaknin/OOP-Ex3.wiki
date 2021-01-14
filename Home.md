@@ -45,7 +45,7 @@ Our results for the runtime comparison of selected algorithms using given graphs
 *For more information about those algorithms can be found [here](https://github.com/LielVaknin/OOP-Ex3/wiki/GraphAlgo)*
 
 ## Computer's specification on which we performed the runtime comparison of the algorithms mentioned above:
-* Processor: i5-7200U 2.50GHZ.
+* Processor: i5-7200U dual core 2.50GHZ.
 * Installed memory (RAM): 16.0 GB.
 * Operating system: Microsoft Windows 10 pro 64 bit.
 
