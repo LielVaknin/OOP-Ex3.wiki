@@ -1,7 +1,7 @@
 This class implemented in the GraphAlgo file which included in the src package.<br />
 It inherits from the given GraphAlgoInterface abstract class and represents a Directed Weighted Graph Theory algorithms.
 
-The class includes a set of operations applicable on a graph type of [DiGraph](https://github.com/LielVaknin/Ex3/wiki/DiGraph).
+The class includes a set of operations applicable on a graph type of [DiGraph](https://github.com/LielVaknin/OOP-Ex3/wiki/DiGraph).
 
 #### GraphAlgo methods:
 
